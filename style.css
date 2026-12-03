@@ -154,6 +154,10 @@ main > section { padding: 4.5rem 0; border-top: 1px solid var(--line); }
 }
 .work li { border-top: 2px solid var(--ink); padding-top: 1rem; }
 .work h4 { margin-bottom: 0.5rem; }
+.work h4 a { color: var(--ink); text-decoration-color: var(--cobalt); text-decoration-thickness: 2px; }
+.work h4 a:hover { color: var(--cobalt); }
+.work.public { margin-top: 2.5rem; }
+.work.public + .note { margin-top: 1.5rem; }
 
 /* experience timeline: a real sequence */
 .timeline { list-style: none; padding: 0; margin: 0; }
